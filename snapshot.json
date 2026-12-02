@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T04:38:42.026412-05:00",
-  "today": "2026-12-01",
+  "generated_at": "2026-12-02T03:25:08.250453-05:00",
+  "today": "2026-12-02",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
@@ -28,7 +28,7 @@
         "-11215.70"
       ],
       [
-        "Where that ends up, 30 Dec",
+        "Where that ends up, 31 Dec",
         "1773.26"
       ],
       [
@@ -43,12 +43,12 @@
     "headroom": "1773.26",
     "headroom_day": "2026-12-29",
     "per_day": "59.11",
-    "per_day_day": "2026-12-30",
+    "per_day_day": "2026-12-31",
     "window_days": 30,
-    "window_end": "2026-12-30",
+    "window_end": "2026-12-31",
     "components": {
       "balance": "3598.18",
-      "window_end": "2026-12-30"
+      "window_end": "2026-12-31"
     }
   },
   "today_bills": [],
@@ -192,10 +192,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-01",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-02",
       "closing": "3598.18"
@@ -430,6 +426,10 @@
     },
     {
       "date": "2027-01-29",
+      "closing": "3750.62"
+    },
+    {
+      "date": "2027-01-30",
       "closing": "3750.62"
     }
   ],
