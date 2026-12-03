@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T11:30:33.493557-05:00",
-  "today": "2026-12-02",
+  "generated_at": "2026-12-03T08:03:30.321336-05:00",
+  "today": "2026-12-03",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3598.18",
+  "end_of_day": "3437.08",
   "end_of_week": "6121.67",
   "end_of_month": "1773.26",
   "week_end": "2026-12-06",
@@ -21,15 +21,15 @@
       ],
       [
         "Income over the next 30 days",
-        "9390.78"
+        "13217.17"
       ],
       [
         "Bills over the next 30 days",
         "-11215.70"
       ],
       [
-        "Where that ends up, 31 Dec",
-        "1773.26"
+        "Where that ends up, 1 Jan",
+        "5599.65"
       ],
       [
         "Lowest point along the way, 29 Dec",
@@ -42,16 +42,24 @@
     ],
     "headroom": "1773.26",
     "headroom_day": "2026-12-29",
-    "per_day": "59.11",
+    "per_day": "61.15",
     "per_day_day": "2026-12-31",
     "window_days": 30,
-    "window_end": "2026-12-31",
+    "window_end": "2027-01-01",
     "components": {
       "balance": "3598.18",
-      "window_end": "2026-12-31"
+      "window_end": "2027-01-01"
     }
   },
-  "today_bills": [],
+  "today_bills": [
+    {
+      "name": "JCP&L / FirstEnergy",
+      "amount": "161.10",
+      "tier": 2,
+      "autopay": false,
+      "deferred": false
+    }
+  ],
   "today_income": [],
   "this_week": [
     {
@@ -192,10 +200,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-02",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-03",
       "closing": "3437.08"
@@ -431,6 +435,10 @@
     {
       "date": "2027-01-30",
       "closing": "3750.62"
+    },
+    {
+      "date": "2027-01-31",
+      "closing": "3340.76"
     }
   ],
   "risks": [],
