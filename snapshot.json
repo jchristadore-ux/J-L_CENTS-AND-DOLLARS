@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T15:47:22.154886-05:00",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T05:28:24.342999-05:00",
+  "today": "2026-12-04",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3437.08",
-  "end_of_week": "6121.67",
-  "end_of_month": "1773.26",
+  "end_of_day": "7080.87",
+  "end_of_week": "6282.77",
+  "end_of_month": "1934.36",
   "week_end": "2026-12-06",
-  "minimum_balance": "86.12",
+  "minimum_balance": "247.22",
   "minimum_date": "2027-01-27",
   "shortfall": "0.00",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "1773.26",
+    "safe": "1934.36",
     "explain": [
       [
         "Balance now",
@@ -25,51 +25,59 @@
       ],
       [
         "Bills over the next 30 days",
-        "-11215.70"
+        "-11054.60"
       ],
       [
-        "Where that ends up, 1 Jan",
-        "5599.65"
+        "Where that ends up, 2 Jan",
+        "5760.75"
       ],
       [
         "Lowest point along the way, 29 Dec",
-        "1773.26"
+        "1934.36"
       ],
       [
         "Available to spend",
-        "1773.26"
+        "1934.36"
       ]
     ],
-    "headroom": "1773.26",
+    "headroom": "1934.36",
     "headroom_day": "2026-12-29",
-    "per_day": "61.15",
+    "per_day": "69.08",
     "per_day_day": "2026-12-31",
     "window_days": 30,
-    "window_end": "2027-01-01",
+    "window_end": "2027-01-02",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-01"
+      "window_end": "2027-01-02"
     }
   },
   "today_bills": [
     {
-      "name": "JCP&L / FirstEnergy",
-      "amount": "161.10",
-      "tier": 2,
+      "name": "Culligan",
+      "amount": "307.70",
+      "tier": 5,
       "autopay": false,
+      "deferred": false
+    },
+    {
+      "name": "TJX Rewards",
+      "amount": "36.00",
+      "tier": 5,
+      "autopay": true,
       "deferred": false
     }
   ],
-  "today_income": [],
-  "this_week": [
+  "today_income": [
     {
-      "date": "2026-12-03",
-      "name": "JCP&L / FirstEnergy",
-      "amount": "161.10",
-      "direction": "out",
-      "tier": 2,
-      "deferred": false
+      "name": "Leslie payroll",
+      "amount": "2957.39"
     },
+    {
+      "name": "NJ unemployment",
+      "amount": "869.00"
+    }
+  ],
+  "this_week": [
     {
       "date": "2026-12-04",
       "name": "Leslie payroll",
@@ -201,244 +209,244 @@
   ],
   "curve": [
     {
-      "date": "2026-12-03",
-      "closing": "3437.08"
-    },
-    {
       "date": "2026-12-04",
-      "closing": "6919.77"
+      "closing": "7080.87"
     },
     {
       "date": "2026-12-05",
-      "closing": "6919.77"
+      "closing": "7080.87"
     },
     {
       "date": "2026-12-06",
-      "closing": "6121.67"
+      "closing": "6282.77"
     },
     {
       "date": "2026-12-07",
-      "closing": "6121.67"
+      "closing": "6282.77"
     },
     {
       "date": "2026-12-08",
-      "closing": "5971.67"
+      "closing": "6132.77"
     },
     {
       "date": "2026-12-09",
-      "closing": "5971.67"
+      "closing": "6132.77"
     },
     {
       "date": "2026-12-10",
-      "closing": "5971.67"
+      "closing": "6132.77"
     },
     {
       "date": "2026-12-11",
-      "closing": "6633.92"
+      "closing": "6795.02"
     },
     {
       "date": "2026-12-12",
-      "closing": "6055.65"
+      "closing": "6216.75"
     },
     {
       "date": "2026-12-13",
-      "closing": "5645.79"
+      "closing": "5806.89"
     },
     {
       "date": "2026-12-14",
-      "closing": "3744.17"
+      "closing": "3905.27"
     },
     {
       "date": "2026-12-15",
-      "closing": "3183.17"
+      "closing": "3344.27"
     },
     {
       "date": "2026-12-16",
-      "closing": "3183.17"
+      "closing": "3344.27"
     },
     {
       "date": "2026-12-17",
-      "closing": "2884.17"
+      "closing": "3045.27"
     },
     {
       "date": "2026-12-18",
-      "closing": "6052.37"
+      "closing": "6213.47"
     },
     {
       "date": "2026-12-19",
-      "closing": "4961.84"
+      "closing": "5122.94"
     },
     {
       "date": "2026-12-20",
-      "closing": "4551.98"
+      "closing": "4713.08"
     },
     {
       "date": "2026-12-21",
-      "closing": "4551.98"
+      "closing": "4713.08"
     },
     {
       "date": "2026-12-22",
-      "closing": "4463.98"
+      "closing": "4625.08"
     },
     {
       "date": "2026-12-23",
-      "closing": "4442.67"
+      "closing": "4603.77"
     },
     {
       "date": "2026-12-24",
-      "closing": "3362.41"
+      "closing": "3523.51"
     },
     {
       "date": "2026-12-25",
-      "closing": "4231.41"
+      "closing": "4392.51"
     },
     {
       "date": "2026-12-26",
-      "closing": "4231.41"
+      "closing": "4392.51"
     },
     {
       "date": "2026-12-27",
-      "closing": "3736.77"
+      "closing": "3897.87"
     },
     {
       "date": "2026-12-28",
-      "closing": "1935.15"
+      "closing": "2096.25"
     },
     {
       "date": "2026-12-29",
-      "closing": "1773.26"
+      "closing": "1934.36"
     },
     {
       "date": "2026-12-30",
-      "closing": "1773.26"
+      "closing": "1934.36"
     },
     {
       "date": "2026-12-31",
-      "closing": "1773.26"
+      "closing": "1934.36"
     },
     {
       "date": "2027-01-01",
-      "closing": "5599.65"
+      "closing": "5760.75"
     },
     {
       "date": "2027-01-02",
-      "closing": "5599.65"
+      "closing": "5760.75"
     },
     {
       "date": "2027-01-03",
-      "closing": "5010.23"
+      "closing": "5171.33"
     },
     {
       "date": "2027-01-04",
-      "closing": "4666.53"
+      "closing": "4827.63"
     },
     {
       "date": "2027-01-05",
-      "closing": "4666.53"
+      "closing": "4827.63"
     },
     {
       "date": "2027-01-06",
-      "closing": "4278.29"
+      "closing": "4439.39"
     },
     {
       "date": "2027-01-07",
-      "closing": "4100.99"
+      "closing": "4262.09"
     },
     {
       "date": "2027-01-08",
-      "closing": "4819.99"
+      "closing": "4981.09"
     },
     {
       "date": "2027-01-09",
-      "closing": "4819.99"
+      "closing": "4981.09"
     },
     {
       "date": "2027-01-10",
-      "closing": "4410.13"
+      "closing": "4571.23"
     },
     {
       "date": "2027-01-11",
-      "closing": "2217.38"
+      "closing": "2378.48"
     },
     {
       "date": "2027-01-12",
-      "closing": "1121.61"
+      "closing": "1282.71"
     },
     {
       "date": "2027-01-13",
-      "closing": "1121.61"
+      "closing": "1282.71"
     },
     {
       "date": "2027-01-14",
-      "closing": "1021.61"
+      "closing": "1182.71"
     },
     {
       "date": "2027-01-15",
-      "closing": "4287.00"
+      "closing": "4448.10"
     },
     {
       "date": "2027-01-16",
-      "closing": "4287.00"
+      "closing": "4448.10"
     },
     {
       "date": "2027-01-17",
-      "closing": "3578.14"
+      "closing": "3739.24"
     },
     {
       "date": "2027-01-18",
-      "closing": "2919.95"
+      "closing": "3081.05"
     },
     {
       "date": "2027-01-19",
-      "closing": "2702.95"
+      "closing": "2864.05"
     },
     {
       "date": "2027-01-20",
-      "closing": "2702.95"
+      "closing": "2864.05"
     },
     {
       "date": "2027-01-21",
-      "closing": "2702.95"
+      "closing": "2864.05"
     },
     {
       "date": "2027-01-22",
-      "closing": "3483.95"
+      "closing": "3645.05"
     },
     {
       "date": "2027-01-23",
-      "closing": "3462.64"
+      "closing": "3623.74"
     },
     {
       "date": "2027-01-24",
-      "closing": "1972.52"
+      "closing": "2133.62"
     },
     {
       "date": "2027-01-25",
-      "closing": "170.90"
+      "closing": "332.00"
     },
     {
       "date": "2027-01-26",
-      "closing": "170.90"
+      "closing": "332.00"
     },
     {
       "date": "2027-01-27",
-      "closing": "86.12"
+      "closing": "247.22"
     },
     {
       "date": "2027-01-28",
-      "closing": "86.12"
+      "closing": "247.22"
     },
     {
       "date": "2027-01-29",
-      "closing": "3750.62"
+      "closing": "3911.72"
     },
     {
       "date": "2027-01-30",
-      "closing": "3750.62"
+      "closing": "3911.72"
     },
     {
       "date": "2027-01-31",
-      "closing": "3340.76"
+      "closing": "3501.86"
+    },
+    {
+      "date": "2027-02-01",
+      "closing": "3501.86"
     }
   ],
   "risks": [],
@@ -450,17 +458,6 @@
     "covered": true
   },
   "deferral_window": [
-    {
-      "id": "electric",
-      "name": "JCP&L / FirstEnergy",
-      "date": "2026-12-03",
-      "amount": "161.10",
-      "tier": 2,
-      "deferrable": false,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "culligan",
       "name": "Culligan",
@@ -762,20 +759,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "electric",
-      "name": "JCP&L / FirstEnergy",
-      "amount": "418.98",
-      "due_day": 3,
-      "frequency": "monthly",
-      "next_date": "2026-12-03",
-      "tier": 2,
-      "active": true,
-      "variable": true,
-      "needs_review": false,
-      "source": "statement",
-      "note": "Month-of-year profile blended from 34 JCP&L payments across Dec 2021-Dec 2024 and the 2025-26 statements. Electric is the one utility paid reliably every month, so a month-of-year mean is meaningful for it."
-    },
     {
       "id": "culligan",
       "name": "Culligan",
@@ -1195,6 +1178,20 @@
       "needs_review": false,
       "source": "statement",
       "note": ""
+    },
+    {
+      "id": "electric",
+      "name": "JCP&L / FirstEnergy",
+      "amount": "418.98",
+      "due_day": 3,
+      "frequency": "monthly",
+      "next_date": "2027-01-03",
+      "tier": 2,
+      "active": true,
+      "variable": true,
+      "needs_review": false,
+      "source": "statement",
+      "note": "Month-of-year profile blended from 34 JCP&L payments across Dec 2021-Dec 2024 and the 2025-26 statements. Electric is the one utility paid reliably every month, so a month-of-year mean is meaningful for it."
     },
     {
       "id": "trash-2027-q1",
