@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T21:42:48.816596-05:00",
-  "today": "2026-12-04",
+  "generated_at": "2026-12-05T14:01:20.770757-05:00",
+  "today": "2026-12-05",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "7080.87",
-  "end_of_week": "6282.77",
-  "end_of_month": "1934.36",
+  "end_of_day": "3598.18",
+  "end_of_week": "2800.08",
+  "end_of_month": "-1548.33",
   "week_end": "2026-12-06",
-  "minimum_balance": "247.22",
+  "minimum_balance": "-3235.47",
   "minimum_date": "2027-01-27",
-  "shortfall": "0.00",
+  "shortfall": "3235.47",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "1934.36",
+    "safe": "-1548.33",
     "explain": [
       [
         "Balance now",
@@ -21,95 +21,39 @@
       ],
       [
         "Income over the next 30 days",
-        "13217.17"
+        "9390.78"
       ],
       [
         "Bills over the next 30 days",
-        "-11054.60"
+        "-11300.32"
       ],
       [
-        "Where that ends up, 2 Jan",
-        "5760.75"
+        "Where that ends up, 3 Jan",
+        "1688.64"
       ],
       [
         "Lowest point along the way, 29 Dec",
-        "1934.36"
+        "-1548.33"
       ],
       [
         "Available to spend",
-        "1934.36"
+        "-1548.33"
       ]
     ],
-    "headroom": "1934.36",
+    "headroom": "-1548.33",
     "headroom_day": "2026-12-29",
-    "per_day": "69.08",
-    "per_day_day": "2026-12-31",
+    "per_day": "-61.93",
+    "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-02",
+    "window_end": "2027-01-03",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-02"
+      "window_end": "2027-01-03"
     }
   },
-  "today_bills": [
-    {
-      "name": "Culligan",
-      "amount": "307.70",
-      "tier": 5,
-      "autopay": false,
-      "deferred": false
-    },
-    {
-      "name": "TJX Rewards",
-      "amount": "36.00",
-      "tier": 5,
-      "autopay": true,
-      "deferred": false
-    }
-  ],
-  "today_income": [
-    {
-      "name": "Leslie payroll",
-      "amount": "2957.39"
-    },
-    {
-      "name": "NJ unemployment",
-      "amount": "869.00"
-    }
-  ],
+  "today_bills": [],
+  "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-04",
-      "name": "Leslie payroll",
-      "amount": "2957.39",
-      "direction": "in",
-      "tier": 0,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-04",
-      "name": "NJ unemployment",
-      "amount": "869.00",
-      "direction": "in",
-      "tier": 0,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Culligan",
-      "amount": "307.70",
-      "direction": "out",
-      "tier": 5,
-      "deferred": false
-    },
-    {
-      "date": "2026-12-04",
-      "name": "TJX Rewards",
-      "amount": "36.00",
-      "direction": "out",
-      "tier": 5,
-      "deferred": false
-    },
     {
       "date": "2026-12-06",
       "name": "One Main loan",
@@ -209,277 +153,341 @@
   ],
   "curve": [
     {
-      "date": "2026-12-04",
-      "closing": "7080.87"
-    },
-    {
       "date": "2026-12-05",
-      "closing": "7080.87"
+      "closing": "3598.18"
     },
     {
       "date": "2026-12-06",
-      "closing": "6282.77"
+      "closing": "2800.08"
     },
     {
       "date": "2026-12-07",
-      "closing": "6282.77"
+      "closing": "2800.08"
     },
     {
       "date": "2026-12-08",
-      "closing": "6132.77"
+      "closing": "2650.08"
     },
     {
       "date": "2026-12-09",
-      "closing": "6132.77"
+      "closing": "2650.08"
     },
     {
       "date": "2026-12-10",
-      "closing": "6132.77"
+      "closing": "2650.08"
     },
     {
       "date": "2026-12-11",
-      "closing": "6795.02"
+      "closing": "3312.33"
     },
     {
       "date": "2026-12-12",
-      "closing": "6216.75"
+      "closing": "2734.06"
     },
     {
       "date": "2026-12-13",
-      "closing": "5806.89"
+      "closing": "2324.20"
     },
     {
       "date": "2026-12-14",
-      "closing": "3905.27"
+      "closing": "422.58"
     },
     {
       "date": "2026-12-15",
-      "closing": "3344.27"
+      "closing": "-138.42"
     },
     {
       "date": "2026-12-16",
-      "closing": "3344.27"
+      "closing": "-138.42"
     },
     {
       "date": "2026-12-17",
-      "closing": "3045.27"
+      "closing": "-437.42"
     },
     {
       "date": "2026-12-18",
-      "closing": "6213.47"
+      "closing": "2730.78"
     },
     {
       "date": "2026-12-19",
-      "closing": "5122.94"
+      "closing": "1640.25"
     },
     {
       "date": "2026-12-20",
-      "closing": "4713.08"
+      "closing": "1230.39"
     },
     {
       "date": "2026-12-21",
-      "closing": "4713.08"
+      "closing": "1230.39"
     },
     {
       "date": "2026-12-22",
-      "closing": "4625.08"
+      "closing": "1142.39"
     },
     {
       "date": "2026-12-23",
-      "closing": "4603.77"
+      "closing": "1121.08"
     },
     {
       "date": "2026-12-24",
-      "closing": "3523.51"
+      "closing": "40.82"
     },
     {
       "date": "2026-12-25",
-      "closing": "4392.51"
+      "closing": "909.82"
     },
     {
       "date": "2026-12-26",
-      "closing": "4392.51"
+      "closing": "909.82"
     },
     {
       "date": "2026-12-27",
-      "closing": "3897.87"
+      "closing": "415.18"
     },
     {
       "date": "2026-12-28",
-      "closing": "2096.25"
+      "closing": "-1386.44"
     },
     {
       "date": "2026-12-29",
-      "closing": "1934.36"
+      "closing": "-1548.33"
     },
     {
       "date": "2026-12-30",
-      "closing": "1934.36"
+      "closing": "-1548.33"
     },
     {
       "date": "2026-12-31",
-      "closing": "1934.36"
+      "closing": "-1548.33"
     },
     {
       "date": "2027-01-01",
-      "closing": "5760.75"
+      "closing": "2278.06"
     },
     {
       "date": "2027-01-02",
-      "closing": "5760.75"
+      "closing": "2278.06"
     },
     {
       "date": "2027-01-03",
-      "closing": "5171.33"
+      "closing": "1688.64"
     },
     {
       "date": "2027-01-04",
-      "closing": "4827.63"
+      "closing": "1344.94"
     },
     {
       "date": "2027-01-05",
-      "closing": "4827.63"
+      "closing": "1344.94"
     },
     {
       "date": "2027-01-06",
-      "closing": "4439.39"
+      "closing": "956.70"
     },
     {
       "date": "2027-01-07",
-      "closing": "4262.09"
+      "closing": "779.40"
     },
     {
       "date": "2027-01-08",
-      "closing": "4981.09"
+      "closing": "1498.40"
     },
     {
       "date": "2027-01-09",
-      "closing": "4981.09"
+      "closing": "1498.40"
     },
     {
       "date": "2027-01-10",
-      "closing": "4571.23"
+      "closing": "1088.54"
     },
     {
       "date": "2027-01-11",
-      "closing": "2378.48"
+      "closing": "-1104.21"
     },
     {
       "date": "2027-01-12",
-      "closing": "1282.71"
+      "closing": "-2199.98"
     },
     {
       "date": "2027-01-13",
-      "closing": "1282.71"
+      "closing": "-2199.98"
     },
     {
       "date": "2027-01-14",
-      "closing": "1182.71"
+      "closing": "-2299.98"
     },
     {
       "date": "2027-01-15",
-      "closing": "4448.10"
+      "closing": "965.41"
     },
     {
       "date": "2027-01-16",
-      "closing": "4448.10"
+      "closing": "965.41"
     },
     {
       "date": "2027-01-17",
-      "closing": "3739.24"
+      "closing": "256.55"
     },
     {
       "date": "2027-01-18",
-      "closing": "3081.05"
+      "closing": "-401.64"
     },
     {
       "date": "2027-01-19",
-      "closing": "2864.05"
+      "closing": "-618.64"
     },
     {
       "date": "2027-01-20",
-      "closing": "2864.05"
+      "closing": "-618.64"
     },
     {
       "date": "2027-01-21",
-      "closing": "2864.05"
+      "closing": "-618.64"
     },
     {
       "date": "2027-01-22",
-      "closing": "3645.05"
+      "closing": "162.36"
     },
     {
       "date": "2027-01-23",
-      "closing": "3623.74"
+      "closing": "141.05"
     },
     {
       "date": "2027-01-24",
-      "closing": "2133.62"
+      "closing": "-1349.07"
     },
     {
       "date": "2027-01-25",
-      "closing": "332.00"
+      "closing": "-3150.69"
     },
     {
       "date": "2027-01-26",
-      "closing": "332.00"
+      "closing": "-3150.69"
     },
     {
       "date": "2027-01-27",
-      "closing": "247.22"
+      "closing": "-3235.47"
     },
     {
       "date": "2027-01-28",
-      "closing": "247.22"
+      "closing": "-3235.47"
     },
     {
       "date": "2027-01-29",
-      "closing": "3911.72"
+      "closing": "429.03"
     },
     {
       "date": "2027-01-30",
-      "closing": "3911.72"
+      "closing": "429.03"
     },
     {
       "date": "2027-01-31",
-      "closing": "3501.86"
+      "closing": "19.17"
     },
     {
       "date": "2027-02-01",
-      "closing": "3501.86"
+      "closing": "19.17"
+    },
+    {
+      "date": "2027-02-02",
+      "closing": "19.17"
     }
   ],
-  "risks": [],
+  "risks": [
+    {
+      "id": "negative_balance:2026-12-15",
+      "type": "negative_balance",
+      "severity": "critical",
+      "title": "Balance goes negative Tue 15 Dec",
+      "detail": "Projected -$138.42 on Tue 15 Dec. Lowest point is -$3,235.47 on Wed 27 Jan.",
+      "amount": "3235.47",
+      "when": "2026-12-15"
+    },
+    {
+      "id": "secured_payment:mortgage:2026-12-28",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "Mortgage may not clear",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $415.18 available that day.",
+      "amount": "1386.44",
+      "when": "2026-12-28"
+    },
+    {
+      "id": "secured_payment:ccu-car-loan:2027-01-18",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "CCU car loan may not clear",
+      "detail": "CCU car loan of $306.90 is due Mon 18 Jan with only $256.55 available that day.",
+      "amount": "50.35",
+      "when": "2027-01-18"
+    },
+    {
+      "id": "secured_payment:car-payment:2027-01-24",
+      "type": "secured_payment",
+      "severity": "critical",
+      "title": "Kia may not clear",
+      "detail": "Kia of $742.65 is due Sun 24 Jan with only $141.05 available that day.",
+      "amount": "601.60",
+      "when": "2027-01-24"
+    },
+    {
+      "id": "large_payment:mortgage:2026-12-28",
+      "type": "large_payment",
+      "severity": "high",
+      "title": "Mortgage $1,801.62 may be short",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $415.18.",
+      "amount": "1386.44",
+      "when": "2026-12-28"
+    },
+    {
+      "id": "discretionary:2026-12-29",
+      "type": "discretionary",
+      "severity": "medium",
+      "title": "Nothing available to spend: -$1,548.33",
+      "detail": "Over the next 30 days the balance reaches -$1,548.33 on Tue 29 Dec. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "1548.33",
+      "when": "2026-12-29"
+    }
+  ],
   "plan": {
-    "summary": "No shortfall to solve.",
-    "shortfall": "0.00",
-    "problem_day": null,
-    "candidates": [],
-    "covered": true
+    "summary": "Deferring Home Depot $100.00, Loew & Patel braces $400.00, PNC $150.00, Comenity $65.00, T-Mobile Lia $20.75 frees $735.75, which is short of the $3,235.47 needed by 15 Dec.",
+    "shortfall": "3235.47",
+    "problem_day": "2026-12-15",
+    "candidates": [
+      {
+        "name": "Home Depot",
+        "amount": "100.00",
+        "date": "2026-12-14",
+        "tier": 5
+      },
+      {
+        "name": "Loew & Patel braces",
+        "amount": "400.00",
+        "date": "2026-12-15",
+        "tier": 4
+      },
+      {
+        "name": "PNC",
+        "amount": "150.00",
+        "date": "2026-12-08",
+        "tier": 3
+      },
+      {
+        "name": "Comenity",
+        "amount": "65.00",
+        "date": "2026-12-12",
+        "tier": 3
+      },
+      {
+        "name": "T-Mobile Lia",
+        "amount": "20.75",
+        "date": "2026-12-11",
+        "tier": 2
+      }
+    ],
+    "covered": false
   },
   "deferral_window": [
-    {
-      "id": "culligan",
-      "name": "Culligan",
-      "date": "2026-12-04",
-      "amount": "307.70",
-      "tier": 5,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
-    {
-      "id": "tjmaxx",
-      "name": "TJX Rewards",
-      "date": "2026-12-04",
-      "amount": "36.00",
-      "tier": 5,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "onemain-loan",
       "name": "One Main loan",
@@ -759,34 +767,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "culligan",
-      "name": "Culligan",
-      "amount": "40.39",
-      "due_day": 4,
-      "frequency": "monthly",
-      "next_date": "2026-12-04",
-      "tier": 5,
-      "active": true,
-      "variable": true,
-      "needs_review": true,
-      "source": "statement",
-      "note": "Base $40.39, but 01/05 was $307.70 and 04/06 was $143.39 - likely periodic salt or service deliveries on top."
-    },
-    {
-      "id": "tjmaxx",
-      "name": "TJX Rewards",
-      "amount": "36.00",
-      "due_day": 4,
-      "frequency": "monthly",
-      "next_date": "2026-12-04",
-      "tier": 5,
-      "active": true,
-      "variable": false,
-      "needs_review": false,
-      "source": "statement",
-      "note": ""
-    },
     {
       "id": "fuel",
       "name": "Fuel",
@@ -1194,6 +1174,34 @@
       "note": "Month-of-year profile blended from 34 JCP&L payments across Dec 2021-Dec 2024 and the 2025-26 statements. Electric is the one utility paid reliably every month, so a month-of-year mean is meaningful for it."
     },
     {
+      "id": "culligan",
+      "name": "Culligan",
+      "amount": "40.39",
+      "due_day": 4,
+      "frequency": "monthly",
+      "next_date": "2027-01-04",
+      "tier": 5,
+      "active": true,
+      "variable": true,
+      "needs_review": true,
+      "source": "statement",
+      "note": "Base $40.39, but 01/05 was $307.70 and 04/06 was $143.39 - likely periodic salt or service deliveries on top."
+    },
+    {
+      "id": "tjmaxx",
+      "name": "TJX Rewards",
+      "amount": "36.00",
+      "due_day": 4,
+      "frequency": "monthly",
+      "next_date": "2027-01-04",
+      "tier": 5,
+      "active": true,
+      "variable": false,
+      "needs_review": false,
+      "source": "statement",
+      "note": ""
+    },
+    {
       "id": "trash-2027-q1",
       "name": "Republic trash Q1",
       "amount": "177.30",
@@ -1364,32 +1372,32 @@
   ],
   "income": [
     {
-      "id": "leslie-payroll",
-      "name": "Leslie payroll",
-      "amount": "2957.39",
-      "due_day": null,
-      "frequency": "biweekly",
-      "next_date": "2026-12-04",
-      "tier": 5,
-      "active": true,
-      "variable": false,
-      "needs_review": true,
-      "source": "household",
-      "note": "Added 11 Sep 2026: Leslie has returned to work, $2,957.39 every two weeks. ANCHOR IS AN ASSUMPTION: the placeholder first cheque was dated 11 Sep 2026, so the first full modelled pay is set two weeks later, 25 Sep 2026. That also keeps it off today, whose deposit is already inside the entered balanc"
-    },
-    {
       "id": "unemployment",
       "name": "NJ unemployment",
       "amount": "869.00",
       "due_day": null,
       "frequency": "weekly",
-      "next_date": "2026-12-04",
+      "next_date": "2026-12-11",
       "tier": 5,
       "active": true,
       "variable": false,
       "needs_review": true,
       "source": "household",
       "note": "Added 11 Sep 2026. Replaces the weekly Insight Global payroll, which ended. $869/week as stated by the household. ANCHOR IS AN ASSUMPTION: set to 18 Sep 2026 so the first modelled payment falls after today's entered balance rather than on top of it. Correct the anchor to the real payment weekday onc"
+    },
+    {
+      "id": "leslie-payroll",
+      "name": "Leslie payroll",
+      "amount": "2957.39",
+      "due_day": null,
+      "frequency": "biweekly",
+      "next_date": "2026-12-18",
+      "tier": 5,
+      "active": true,
+      "variable": false,
+      "needs_review": true,
+      "source": "household",
+      "note": "Added 11 Sep 2026: Leslie has returned to work, $2,957.39 every two weeks. ANCHOR IS AN ASSUMPTION: the placeholder first cheque was dated 11 Sep 2026, so the first full modelled pay is set two weeks later, 25 Sep 2026. That also keeps it off today, whose deposit is already inside the entered balanc"
     },
     {
       "id": "boe-payroll",
