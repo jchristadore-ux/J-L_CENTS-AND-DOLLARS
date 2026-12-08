@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T19:15:36.794489-05:00",
-  "today": "2026-12-07",
+  "generated_at": "2026-12-08T01:56:09.514002-05:00",
+  "today": "2026-12-08",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3598.18",
+  "end_of_day": "3448.18",
   "end_of_week": "3122.30",
   "end_of_month": "-750.23",
   "week_end": "2026-12-13",
@@ -25,11 +25,11 @@
       ],
       [
         "Bills over the next 30 days",
-        "-10845.92"
+        "-11234.16"
       ],
       [
-        "Where that ends up, 5 Jan",
-        "2143.04"
+        "Where that ends up, 6 Jan",
+        "1754.80"
       ],
       [
         "Lowest point along the way, 29 Dec",
@@ -42,16 +42,24 @@
     ],
     "headroom": "-750.23",
     "headroom_day": "2026-12-29",
-    "per_day": "-32.62",
+    "per_day": "-34.10",
     "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-05",
+    "window_end": "2027-01-06",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-05"
+      "window_end": "2027-01-06"
     }
   },
-  "today_bills": [],
+  "today_bills": [
+    {
+      "name": "PNC",
+      "amount": "150.00",
+      "tier": 3,
+      "autopay": false,
+      "deferred": false
+    }
+  ],
   "today_income": [],
   "this_week": [
     {
@@ -192,10 +200,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-07",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-08",
       "closing": "3448.18"
@@ -431,6 +435,10 @@
     {
       "date": "2027-02-04",
       "closing": "295.29"
+    },
+    {
+      "date": "2027-02-05",
+      "closing": "1164.29"
     }
   ],
   "risks": [
