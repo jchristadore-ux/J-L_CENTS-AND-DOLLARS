@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T17:10:47.209628-05:00",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09T00:12:46.830952-05:00",
+  "today": "2026-12-09",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3448.18",
-  "end_of_week": "3122.30",
-  "end_of_month": "-750.23",
+  "end_of_day": "3598.18",
+  "end_of_week": "3272.30",
+  "end_of_month": "-600.23",
   "week_end": "2026-12-13",
-  "minimum_balance": "-2437.37",
+  "minimum_balance": "-2287.37",
   "minimum_date": "2027-01-27",
-  "shortfall": "2437.37",
+  "shortfall": "2287.37",
   "allowance": "0.00",
   "discretionary": {
-    "safe": "-750.23",
+    "safe": "-600.23",
     "explain": [
       [
         "Balance now",
@@ -25,51 +25,35 @@
       ],
       [
         "Bills over the next 30 days",
-        "-11234.16"
+        "-11261.46"
       ],
       [
-        "Where that ends up, 6 Jan",
-        "1754.80"
+        "Where that ends up, 7 Jan",
+        "1727.50"
       ],
       [
         "Lowest point along the way, 29 Dec",
-        "-750.23"
+        "-600.23"
       ],
       [
         "Available to spend",
-        "-750.23"
+        "-600.23"
       ]
     ],
-    "headroom": "-750.23",
+    "headroom": "-600.23",
     "headroom_day": "2026-12-29",
-    "per_day": "-34.10",
+    "per_day": "-28.58",
     "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-06",
+    "window_end": "2027-01-07",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-06"
+      "window_end": "2027-01-07"
     }
   },
-  "today_bills": [
-    {
-      "name": "PNC",
-      "amount": "150.00",
-      "tier": 3,
-      "autopay": false,
-      "deferred": false
-    }
-  ],
+  "today_bills": [],
   "today_income": [],
   "this_week": [
-    {
-      "date": "2026-12-08",
-      "name": "PNC",
-      "amount": "150.00",
-      "direction": "out",
-      "tier": 3,
-      "deferred": false
-    },
     {
       "date": "2026-12-11",
       "name": "NJ unemployment",
@@ -201,244 +185,244 @@
   ],
   "curve": [
     {
-      "date": "2026-12-08",
-      "closing": "3448.18"
-    },
-    {
       "date": "2026-12-09",
-      "closing": "3448.18"
+      "closing": "3598.18"
     },
     {
       "date": "2026-12-10",
-      "closing": "3448.18"
+      "closing": "3598.18"
     },
     {
       "date": "2026-12-11",
-      "closing": "4110.43"
+      "closing": "4260.43"
     },
     {
       "date": "2026-12-12",
-      "closing": "3532.16"
+      "closing": "3682.16"
     },
     {
       "date": "2026-12-13",
-      "closing": "3122.30"
+      "closing": "3272.30"
     },
     {
       "date": "2026-12-14",
-      "closing": "1220.68"
+      "closing": "1370.68"
     },
     {
       "date": "2026-12-15",
-      "closing": "659.68"
+      "closing": "809.68"
     },
     {
       "date": "2026-12-16",
-      "closing": "659.68"
+      "closing": "809.68"
     },
     {
       "date": "2026-12-17",
-      "closing": "360.68"
+      "closing": "510.68"
     },
     {
       "date": "2026-12-18",
-      "closing": "3528.88"
+      "closing": "3678.88"
     },
     {
       "date": "2026-12-19",
-      "closing": "2438.35"
+      "closing": "2588.35"
     },
     {
       "date": "2026-12-20",
-      "closing": "2028.49"
+      "closing": "2178.49"
     },
     {
       "date": "2026-12-21",
-      "closing": "2028.49"
+      "closing": "2178.49"
     },
     {
       "date": "2026-12-22",
-      "closing": "1940.49"
+      "closing": "2090.49"
     },
     {
       "date": "2026-12-23",
-      "closing": "1919.18"
+      "closing": "2069.18"
     },
     {
       "date": "2026-12-24",
-      "closing": "838.92"
+      "closing": "988.92"
     },
     {
       "date": "2026-12-25",
-      "closing": "1707.92"
+      "closing": "1857.92"
     },
     {
       "date": "2026-12-26",
-      "closing": "1707.92"
+      "closing": "1857.92"
     },
     {
       "date": "2026-12-27",
-      "closing": "1213.28"
+      "closing": "1363.28"
     },
     {
       "date": "2026-12-28",
-      "closing": "-588.34"
+      "closing": "-438.34"
     },
     {
       "date": "2026-12-29",
-      "closing": "-750.23"
+      "closing": "-600.23"
     },
     {
       "date": "2026-12-30",
-      "closing": "-750.23"
+      "closing": "-600.23"
     },
     {
       "date": "2026-12-31",
-      "closing": "-750.23"
+      "closing": "-600.23"
     },
     {
       "date": "2027-01-01",
-      "closing": "3076.16"
+      "closing": "3226.16"
     },
     {
       "date": "2027-01-02",
-      "closing": "3076.16"
+      "closing": "3226.16"
     },
     {
       "date": "2027-01-03",
-      "closing": "2486.74"
+      "closing": "2636.74"
     },
     {
       "date": "2027-01-04",
-      "closing": "2143.04"
+      "closing": "2293.04"
     },
     {
       "date": "2027-01-05",
-      "closing": "2143.04"
+      "closing": "2293.04"
     },
     {
       "date": "2027-01-06",
-      "closing": "1754.80"
+      "closing": "1904.80"
     },
     {
       "date": "2027-01-07",
-      "closing": "1577.50"
+      "closing": "1727.50"
     },
     {
       "date": "2027-01-08",
-      "closing": "2296.50"
+      "closing": "2446.50"
     },
     {
       "date": "2027-01-09",
-      "closing": "2296.50"
+      "closing": "2446.50"
     },
     {
       "date": "2027-01-10",
-      "closing": "1886.64"
+      "closing": "2036.64"
     },
     {
       "date": "2027-01-11",
-      "closing": "-306.11"
+      "closing": "-156.11"
     },
     {
       "date": "2027-01-12",
-      "closing": "-1401.88"
+      "closing": "-1251.88"
     },
     {
       "date": "2027-01-13",
-      "closing": "-1401.88"
+      "closing": "-1251.88"
     },
     {
       "date": "2027-01-14",
-      "closing": "-1501.88"
+      "closing": "-1351.88"
     },
     {
       "date": "2027-01-15",
-      "closing": "1763.51"
+      "closing": "1913.51"
     },
     {
       "date": "2027-01-16",
-      "closing": "1763.51"
+      "closing": "1913.51"
     },
     {
       "date": "2027-01-17",
-      "closing": "1054.65"
+      "closing": "1204.65"
     },
     {
       "date": "2027-01-18",
-      "closing": "396.46"
+      "closing": "546.46"
     },
     {
       "date": "2027-01-19",
-      "closing": "179.46"
+      "closing": "329.46"
     },
     {
       "date": "2027-01-20",
-      "closing": "179.46"
+      "closing": "329.46"
     },
     {
       "date": "2027-01-21",
-      "closing": "179.46"
+      "closing": "329.46"
     },
     {
       "date": "2027-01-22",
-      "closing": "960.46"
+      "closing": "1110.46"
     },
     {
       "date": "2027-01-23",
-      "closing": "939.15"
+      "closing": "1089.15"
     },
     {
       "date": "2027-01-24",
-      "closing": "-550.97"
+      "closing": "-400.97"
     },
     {
       "date": "2027-01-25",
-      "closing": "-2352.59"
+      "closing": "-2202.59"
     },
     {
       "date": "2027-01-26",
-      "closing": "-2352.59"
+      "closing": "-2202.59"
     },
     {
       "date": "2027-01-27",
-      "closing": "-2437.37"
+      "closing": "-2287.37"
     },
     {
       "date": "2027-01-28",
-      "closing": "-2437.37"
+      "closing": "-2287.37"
     },
     {
       "date": "2027-01-29",
-      "closing": "1227.13"
+      "closing": "1377.13"
     },
     {
       "date": "2027-01-30",
-      "closing": "1227.13"
+      "closing": "1377.13"
     },
     {
       "date": "2027-01-31",
-      "closing": "817.27"
+      "closing": "967.27"
     },
     {
       "date": "2027-02-01",
-      "closing": "817.27"
+      "closing": "967.27"
     },
     {
       "date": "2027-02-02",
-      "closing": "817.27"
+      "closing": "967.27"
     },
     {
       "date": "2027-02-03",
-      "closing": "638.99"
+      "closing": "788.99"
     },
     {
       "date": "2027-02-04",
-      "closing": "295.29"
+      "closing": "445.29"
     },
     {
       "date": "2027-02-05",
-      "closing": "1164.29"
+      "closing": "1314.29"
+    },
+    {
+      "date": "2027-02-06",
+      "closing": "926.05"
     }
   ],
   "risks": [
@@ -447,8 +431,8 @@
       "type": "secured_payment",
       "severity": "critical",
       "title": "Mortgage may not clear",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,213.28 available that day.",
-      "amount": "588.34",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec with only $1,363.28 available that day.",
+      "amount": "438.34",
       "when": "2026-12-28"
     },
     {
@@ -456,8 +440,8 @@
       "type": "negative_balance",
       "severity": "critical",
       "title": "Balance goes negative Mon 28 Dec",
-      "detail": "Projected -$588.34 on Mon 28 Dec. Lowest point is -$2,437.37 on Wed 27 Jan.",
-      "amount": "2437.37",
+      "detail": "Projected -$438.34 on Mon 28 Dec. Lowest point is -$2,287.37 on Wed 27 Jan.",
+      "amount": "2287.37",
       "when": "2026-12-28"
     },
     {
@@ -465,23 +449,23 @@
       "type": "large_payment",
       "severity": "high",
       "title": "Mortgage $1,801.62 may be short",
-      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,213.28.",
-      "amount": "588.34",
+      "detail": "Mortgage of $1,801.62 is due Mon 28 Dec against a projected opening balance of $1,363.28.",
+      "amount": "438.34",
       "when": "2026-12-28"
     },
     {
       "id": "discretionary:2026-12-29",
       "type": "discretionary",
       "severity": "medium",
-      "title": "Nothing available to spend: -$750.23",
-      "detail": "Over the next 30 days the balance reaches -$750.23 on Tue 29 Dec. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
-      "amount": "750.23",
+      "title": "Nothing available to spend: -$600.23",
+      "detail": "Over the next 30 days the balance reaches -$600.23 on Tue 29 Dec. That is bills and income only — no everyday spending is counted in it, so anything spent makes it worse by that much.",
+      "amount": "600.23",
       "when": "2026-12-29"
     }
   ],
   "plan": {
-    "summary": "Deferring Lowes $126.00, Home Depot $100.00, Netflix $21.31, Loew & Patel braces $400.00, Capital One CC $163.00, PNC $150.00, Chase CC Amazon $136.00, Chase CC United $88.00, Barclay Old Navy $84.78, Comenity $65.00, Comcast $138.93, T-Mobile Lia $20.75 frees $1,493.77, which is short of the $2,437.37 needed by 28 Dec.",
-    "shortfall": "2437.37",
+    "summary": "Deferring Lowes $126.00, Home Depot $100.00, Netflix $21.31, Loew & Patel braces $400.00, Capital One CC $163.00, Chase CC Amazon $136.00, Chase CC United $88.00, Barclay Old Navy $84.78, Comenity $65.00, Comcast $138.93, T-Mobile Lia $20.75 frees $1,343.77, which is short of the $2,287.37 needed by 28 Dec.",
+    "shortfall": "2287.37",
     "problem_day": "2026-12-28",
     "candidates": [
       {
@@ -512,12 +496,6 @@
         "name": "Capital One CC",
         "amount": "163.00",
         "date": "2026-12-17",
-        "tier": 3
-      },
-      {
-        "name": "PNC",
-        "amount": "150.00",
-        "date": "2026-12-08",
         "tier": 3
       },
       {
@@ -560,17 +538,6 @@
     "covered": false
   },
   "deferral_window": [
-    {
-      "id": "pnc",
-      "name": "PNC",
-      "date": "2026-12-08",
-      "amount": "150.00",
-      "tier": 3,
-      "deferrable": true,
-      "secured": false,
-      "deferred": false,
-      "in_week": true
-    },
     {
       "id": "gas-utility",
       "name": "Elizabethtown Gas",
@@ -883,20 +850,6 @@
   "deferred_total": "0.00",
   "lookahead_days": 14,
   "bills": [
-    {
-      "id": "pnc",
-      "name": "PNC",
-      "amount": "70.00",
-      "due_day": 8,
-      "frequency": "monthly",
-      "next_date": "2026-12-08",
-      "tier": 3,
-      "active": true,
-      "variable": true,
-      "needs_review": true,
-      "source": "statement",
-      "note": "Varies $70.00-$150.00 and the date moves. $70.00 is the recent floor."
-    },
     {
       "id": "gas-utility",
       "name": "Elizabethtown Gas",
@@ -1330,6 +1283,20 @@
       "needs_review": true,
       "source": "statement",
       "note": "See trash. Next quarterly instalment."
+    },
+    {
+      "id": "pnc",
+      "name": "PNC",
+      "amount": "70.00",
+      "due_day": 8,
+      "frequency": "monthly",
+      "next_date": "2027-01-08",
+      "tier": 3,
+      "active": true,
+      "variable": true,
+      "needs_review": true,
+      "source": "statement",
+      "note": "Varies $70.00-$150.00 and the date moves. $70.00 is the recent floor."
     },
     {
       "id": "lacrosse-2627-inst-2",
