@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T23:03:31.187882-05:00",
-  "today": "2026-12-10",
+  "generated_at": "2026-12-11T05:42:28.668408-05:00",
+  "today": "2026-12-11",
   "balance": "3598.18",
   "balance_is_fresh": false,
   "balance_entered_at": null,
-  "end_of_day": "3598.18",
+  "end_of_day": "4260.43",
   "end_of_week": "3272.30",
   "end_of_month": "-600.23",
   "week_end": "2026-12-13",
@@ -28,7 +28,7 @@
         "-11411.46"
       ],
       [
-        "Where that ends up, 8 Jan",
+        "Where that ends up, 9 Jan",
         "2446.50"
       ],
       [
@@ -42,17 +42,37 @@
     ],
     "headroom": "-600.23",
     "headroom_day": "2026-12-29",
-    "per_day": "-30.01",
+    "per_day": "-31.59",
     "per_day_day": "2026-12-29",
     "window_days": 30,
-    "window_end": "2027-01-08",
+    "window_end": "2027-01-09",
     "components": {
       "balance": "3598.18",
-      "window_end": "2027-01-08"
+      "window_end": "2027-01-09"
     }
   },
-  "today_bills": [],
-  "today_income": [],
+  "today_bills": [
+    {
+      "name": "Elizabethtown Gas",
+      "amount": "186.00",
+      "tier": 2,
+      "autopay": false,
+      "deferred": false
+    },
+    {
+      "name": "T-Mobile Lia",
+      "amount": "20.75",
+      "tier": 2,
+      "autopay": true,
+      "deferred": false
+    }
+  ],
+  "today_income": [
+    {
+      "name": "NJ unemployment",
+      "amount": "869.00"
+    }
+  ],
   "this_week": [
     {
       "date": "2026-12-11",
@@ -184,10 +204,6 @@
     }
   ],
   "curve": [
-    {
-      "date": "2026-12-10",
-      "closing": "3598.18"
-    },
     {
       "date": "2026-12-11",
       "closing": "4260.43"
@@ -423,6 +439,10 @@
     {
       "date": "2027-02-07",
       "closing": "516.19"
+    },
+    {
+      "date": "2027-02-08",
+      "closing": "-1435.43"
     }
   ],
   "risks": [
