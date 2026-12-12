@@ -84,37 +84,45 @@
     }
   ],
   "risks": {
+    "negative_balance:2026-12-17": {
+      "type": "negative_balance",
+      "severity": "critical",
+      "amount": "2949.62",
+      "when": "2026-12-17",
+      "first_seen": "2026-12-12T05:50:14.549071-05:00",
+      "last_seen": "2026-12-12T05:50:14.549071-05:00"
+    },
     "secured_payment:mortgage:2026-12-28": {
       "type": "secured_payment",
       "severity": "critical",
-      "amount": "438.34",
+      "amount": "1100.59",
       "when": "2026-12-28",
       "first_seen": "2026-12-05T14:01:20.770757-05:00",
-      "last_seen": "2026-12-11T22:55:04.623879-05:00"
+      "last_seen": "2026-12-12T05:50:14.549071-05:00"
     },
-    "negative_balance:2026-12-28": {
-      "type": "negative_balance",
+    "secured_payment:car-payment:2027-01-24": {
+      "type": "secured_payment",
       "severity": "critical",
-      "amount": "2287.37",
-      "when": "2026-12-28",
-      "first_seen": "2026-12-07T19:15:36.794489-05:00",
-      "last_seen": "2026-12-11T22:55:04.623879-05:00"
+      "amount": "315.75",
+      "when": "2027-01-24",
+      "first_seen": "2026-12-12T05:50:14.549071-05:00",
+      "last_seen": "2026-12-12T05:50:14.549071-05:00"
     },
     "large_payment:mortgage:2026-12-28": {
       "type": "large_payment",
       "severity": "high",
-      "amount": "438.34",
+      "amount": "1100.59",
       "when": "2026-12-28",
       "first_seen": "2026-12-05T14:01:20.770757-05:00",
-      "last_seen": "2026-12-11T22:55:04.623879-05:00"
+      "last_seen": "2026-12-12T05:50:14.549071-05:00"
     },
     "discretionary:2026-12-29": {
       "type": "discretionary",
       "severity": "medium",
-      "amount": "600.23",
+      "amount": "1262.48",
       "when": "2026-12-29",
       "first_seen": "2026-12-05T14:01:20.770757-05:00",
-      "last_seen": "2026-12-11T22:55:04.623879-05:00"
+      "last_seen": "2026-12-12T05:50:14.549071-05:00"
     }
   },
   "last_daily_sent": "2026-08-31T14:19:49.288583-04:00",
